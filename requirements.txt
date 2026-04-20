@@ -1,0 +1,16 @@
+# Olist E-commerce Analytics Infrastructure
+# Core Data Ingestion & Manipulation
+kaggle
+pandas
+db-dtypes
+pandas-gbq
+
+# Data Warehouse Interactions (Google Cloud BigQuery)
+google-cloud-bigquery
+
+# Data Engineering & Transformations
+dbt-bigquery
+
+# Interactive Dashboard / Business Intelligence Layer
+streamlit
+plotly

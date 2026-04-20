@@ -1,0 +1,5 @@
+FROM python:3.11-slim
+WORKDIR /app
+COPY requirements_docker.txt .
+RUN pip install -r requirements_docker.txt
+CMD ["python", "scripts/kafka_consumer.py"]
